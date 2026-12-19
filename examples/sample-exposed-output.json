@@ -1,0 +1,125 @@
+{
+  "tool": "incident-response-containment-decision-scorer",
+  "version": "1.0.0",
+  "title": "Incident Response Containment Decision Scorer",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "containment-program-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "containment-program-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "containment-program-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "containment-program-1",
+      "id": "decision_authority_named",
+      "title": "Containment authority not named",
+      "detail": "Waiting for approval lets ransomware spread.",
+      "fix": "Name who can order isolation, day and night."
+    },
+    {
+      "severity": "critical",
+      "subject": "containment-program-2",
+      "id": "isolation_options_mapped",
+      "title": "Isolation options not mapped",
+      "detail": "Unknown network paths make containment guesswork.",
+      "fix": "Map host, account and segment isolation options."
+    },
+    {
+      "severity": "critical",
+      "subject": "containment-program-3",
+      "id": "decision_authority_named",
+      "title": "Containment authority not named",
+      "detail": "Waiting for approval lets ransomware spread.",
+      "fix": "Name who can order isolation, day and night."
+    },
+    {
+      "severity": "high",
+      "subject": "containment-program-1",
+      "id": "evidence_preserved_first",
+      "title": "Evidence not preserved before containment",
+      "detail": "Powering off destroys memory evidence.",
+      "fix": "Capture volatile evidence before shutdown where safe."
+    },
+    {
+      "severity": "high",
+      "subject": "containment-program-1",
+      "id": "identity_containment_ready",
+      "title": "Identity containment not ready",
+      "detail": "Hosts isolated but tokens still work.",
+      "fix": "Prepare token revocation and account disable runbooks."
+    },
+    {
+      "severity": "high",
+      "subject": "containment-program-2",
+      "id": "business_impact_weighed",
+      "title": "Business impact not weighed",
+      "detail": "Blind shutdown can cost more than the incident.",
+      "fix": "Pre-agree impact thresholds per critical service."
+    },
+    {
+      "severity": "high",
+      "subject": "containment-program-3",
+      "id": "evidence_preserved_first",
+      "title": "Evidence not preserved before containment",
+      "detail": "Powering off destroys memory evidence.",
+      "fix": "Capture volatile evidence before shutdown where safe."
+    },
+    {
+      "severity": "high",
+      "subject": "containment-program-3",
+      "id": "identity_containment_ready",
+      "title": "Identity containment not ready",
+      "detail": "Hosts isolated but tokens still work.",
+      "fix": "Prepare token revocation and account disable runbooks."
+    },
+    {
+      "severity": "medium",
+      "subject": "containment-program-1",
+      "id": "communications_linked",
+      "title": "Containment comms not linked",
+      "detail": "Teams learn of isolation from user complaints.",
+      "fix": "Link containment steps to comms templates."
+    },
+    {
+      "severity": "medium",
+      "subject": "containment-program-2",
+      "id": "rollback_planned",
+      "title": "Rollback not planned",
+      "detail": "Containment without rollback becomes an outage.",
+      "fix": "Plan staged rollback and validation checks."
+    },
+    {
+      "severity": "medium",
+      "subject": "containment-program-3",
+      "id": "communications_linked",
+      "title": "Containment comms not linked",
+      "detail": "Teams learn of isolation from user complaints.",
+      "fix": "Link containment steps to comms templates."
+    },
+    {
+      "severity": "low",
+      "subject": "containment-program-2",
+      "id": "decisions_drilled",
+      "title": "Containment decisions never drilled",
+      "detail": "Tabletop gaps surface during real incidents.",
+      "fix": "Drill containment decisions with tabletop cases."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "containment_programs": [
+    {
+      "id": "containment-program-1",
+      "criticality": "critical",
+      "decision_authority_named": false,
+      "isolation_options_mapped": true,
+      "evidence_preserved_first": false,
+      "business_impact_weighed": true,
+      "identity_containment_ready": false,
+      "rollback_planned": true,
+      "communications_linked": false,
+      "decisions_drilled": true
+    },
+    {
+      "id": "containment-program-2",
+      "criticality": "high",
+      "decision_authority_named": true,
+      "isolation_options_mapped": false,
+      "evidence_preserved_first": true,
+      "business_impact_weighed": false,
+      "identity_containment_ready": true,
+      "rollback_planned": false,
+      "communications_linked": true,
+      "decisions_drilled": false
+    },
+    {
+      "id": "containment-program-3",
+      "criticality": "medium",
+      "decision_authority_named": false,
+      "isolation_options_mapped": true,
+      "evidence_preserved_first": false,
+      "business_impact_weighed": true,
+      "identity_containment_ready": false,
+      "rollback_planned": true,
+      "communications_linked": false,
+      "decisions_drilled": true
+    }
+  ]
+}

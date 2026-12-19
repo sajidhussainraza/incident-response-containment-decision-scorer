@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,containment-program-1,decision_authority_named,Containment authority not named,Waiting for approval lets ransomware spread.,"Name who can order isolation, day and night.",0.0,F,CRITICAL
+critical,containment-program-1,isolation_options_mapped,Isolation options not mapped,Unknown network paths make containment guesswork.,"Map host, account and segment isolation options.",0.0,F,CRITICAL
+critical,containment-program-2,decision_authority_named,Containment authority not named,Waiting for approval lets ransomware spread.,"Name who can order isolation, day and night.",0.0,F,CRITICAL
+critical,containment-program-2,isolation_options_mapped,Isolation options not mapped,Unknown network paths make containment guesswork.,"Map host, account and segment isolation options.",0.0,F,CRITICAL
+critical,containment-program-3,decision_authority_named,Containment authority not named,Waiting for approval lets ransomware spread.,"Name who can order isolation, day and night.",0.0,F,CRITICAL
+critical,containment-program-3,isolation_options_mapped,Isolation options not mapped,Unknown network paths make containment guesswork.,"Map host, account and segment isolation options.",0.0,F,CRITICAL
+high,containment-program-1,business_impact_weighed,Business impact not weighed,Blind shutdown can cost more than the incident.,Pre-agree impact thresholds per critical service.,0.0,F,CRITICAL
+high,containment-program-1,evidence_preserved_first,Evidence not preserved before containment,Powering off destroys memory evidence.,Capture volatile evidence before shutdown where safe.,0.0,F,CRITICAL
+high,containment-program-1,identity_containment_ready,Identity containment not ready,Hosts isolated but tokens still work.,Prepare token revocation and account disable runbooks.,0.0,F,CRITICAL
+high,containment-program-2,business_impact_weighed,Business impact not weighed,Blind shutdown can cost more than the incident.,Pre-agree impact thresholds per critical service.,0.0,F,CRITICAL
+high,containment-program-2,evidence_preserved_first,Evidence not preserved before containment,Powering off destroys memory evidence.,Capture volatile evidence before shutdown where safe.,0.0,F,CRITICAL
+high,containment-program-2,identity_containment_ready,Identity containment not ready,Hosts isolated but tokens still work.,Prepare token revocation and account disable runbooks.,0.0,F,CRITICAL
+high,containment-program-3,business_impact_weighed,Business impact not weighed,Blind shutdown can cost more than the incident.,Pre-agree impact thresholds per critical service.,0.0,F,CRITICAL
+high,containment-program-3,evidence_preserved_first,Evidence not preserved before containment,Powering off destroys memory evidence.,Capture volatile evidence before shutdown where safe.,0.0,F,CRITICAL
+high,containment-program-3,identity_containment_ready,Identity containment not ready,Hosts isolated but tokens still work.,Prepare token revocation and account disable runbooks.,0.0,F,CRITICAL
+medium,containment-program-1,communications_linked,Containment comms not linked,Teams learn of isolation from user complaints.,Link containment steps to comms templates.,0.0,F,CRITICAL
+medium,containment-program-1,rollback_planned,Rollback not planned,Containment without rollback becomes an outage.,Plan staged rollback and validation checks.,0.0,F,CRITICAL
+medium,containment-program-2,communications_linked,Containment comms not linked,Teams learn of isolation from user complaints.,Link containment steps to comms templates.,0.0,F,CRITICAL
+medium,containment-program-2,rollback_planned,Rollback not planned,Containment without rollback becomes an outage.,Plan staged rollback and validation checks.,0.0,F,CRITICAL
+medium,containment-program-3,communications_linked,Containment comms not linked,Teams learn of isolation from user complaints.,Link containment steps to comms templates.,0.0,F,CRITICAL
+medium,containment-program-3,rollback_planned,Rollback not planned,Containment without rollback becomes an outage.,Plan staged rollback and validation checks.,0.0,F,CRITICAL
+low,containment-program-1,decisions_drilled,Containment decisions never drilled,Tabletop gaps surface during real incidents.,Drill containment decisions with tabletop cases.,0.0,F,CRITICAL
+low,containment-program-2,decisions_drilled,Containment decisions never drilled,Tabletop gaps surface during real incidents.,Drill containment decisions with tabletop cases.,0.0,F,CRITICAL
+low,containment-program-3,decisions_drilled,Containment decisions never drilled,Tabletop gaps surface during real incidents.,Drill containment decisions with tabletop cases.,0.0,F,CRITICAL

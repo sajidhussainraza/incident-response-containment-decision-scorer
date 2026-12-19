@@ -1,0 +1,50 @@
+Incident Response Containment Decision Scorer
+=============================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - containment-program-1: 46.0/100 (critical)
+  - containment-program-2: 54.0/100 (high)
+  - containment-program-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] containment-program-1: Containment authority not named
+  Waiting for approval lets ransomware spread.
+  Fix: Name who can order isolation, day and night.
+[CRITICAL] containment-program-2: Isolation options not mapped
+  Unknown network paths make containment guesswork.
+  Fix: Map host, account and segment isolation options.
+[CRITICAL] containment-program-3: Containment authority not named
+  Waiting for approval lets ransomware spread.
+  Fix: Name who can order isolation, day and night.
+[HIGH] containment-program-1: Evidence not preserved before containment
+  Powering off destroys memory evidence.
+  Fix: Capture volatile evidence before shutdown where safe.
+[HIGH] containment-program-1: Identity containment not ready
+  Hosts isolated but tokens still work.
+  Fix: Prepare token revocation and account disable runbooks.
+[HIGH] containment-program-2: Business impact not weighed
+  Blind shutdown can cost more than the incident.
+  Fix: Pre-agree impact thresholds per critical service.
+[HIGH] containment-program-3: Evidence not preserved before containment
+  Powering off destroys memory evidence.
+  Fix: Capture volatile evidence before shutdown where safe.
+[HIGH] containment-program-3: Identity containment not ready
+  Hosts isolated but tokens still work.
+  Fix: Prepare token revocation and account disable runbooks.
+[MEDIUM] containment-program-1: Containment comms not linked
+  Teams learn of isolation from user complaints.
+  Fix: Link containment steps to comms templates.
+[MEDIUM] containment-program-2: Rollback not planned
+  Containment without rollback becomes an outage.
+  Fix: Plan staged rollback and validation checks.
+[MEDIUM] containment-program-3: Containment comms not linked
+  Teams learn of isolation from user complaints.
+  Fix: Link containment steps to comms templates.
+[LOW] containment-program-2: Containment decisions never drilled
+  Tabletop gaps surface during real incidents.
+  Fix: Drill containment decisions with tabletop cases.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
